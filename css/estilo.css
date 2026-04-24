@@ -1,0 +1,151 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: #f8f9fa;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+header {
+    background: linear-gradient(135deg, #dc3545, #a71d2a);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    letter-spacing: 1px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.navbar .nav-link {
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    padding: 50px 0;
+}
+
+section h2 {
+    margin-bottom: 25px;
+    text-align: center;
+    font-weight: bold;
+    color: #343a40;
+}
+
+/* ===== CARRUSEL ===== */
+.carousel img {
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    margin: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ===== ACORDEON ===== */
+.accordion-button {
+    font-weight: bold;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* ===== GALERIA ===== */
+#galeria img {
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.3s;
+}
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* ===== TABLA ===== */
+table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #dc3545;
+    color: white;
+    text-align: center;
+}
+
+table td {
+    text-align: center;
+}
+
+/* ===== BOTONES ===== */
+#feriado button {
+    margin: 5px;
+    transition: transform 0.2s;
+}
+
+#feriado button:hover {
+    transform: scale(1.1);
+}
+
+/* ===== FORMULARIO ===== */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+form input, form textarea {
+    border-radius: 10px;
+}
+
+form button {
+    width: 100%;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 22px;
+    }
+
+    .carousel img {
+        height: 250px;
+    }
+}
